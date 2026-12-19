@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "appswitcher",
+    "restype": "canopus",
+    "name": "AppSwitcher侧边栏",
+    "description": "AppSwitcher（应用切换器） 是小米手环 9 Pro的 Canopus 常驻侧边快捷坞模块。\n \n主要功能：\n \n- 轻敲屏幕左侧或右侧三下，可分别弹出左侧、右侧快捷坞；也支持边缘滑动弹出。\n​\n- 提供白色小条快捷入口，可打开快捷坞应用列表和底部拖动把手。\n​\n- 可自定义快捷坞中的应用、图标顺序和每页显示数量；支持隐藏应用在系统应用列表中的图标。\n​\n- 提供返回主页、调节亮度、打开应用等快捷操作。\n​\n- 设置页内包含灵敏度档位、校准向导、摇腕误触保护、显示与动画开关等。\n​",
+    "preview": [
+      "media/64839.png",
+      "media/64823.png",
+      "media/64822.png",
+      "media/64821.png"
+    ],
+    "icon": "media/64820.png",
+    "cover": "media/64827.jpg",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "0.4.34",
+      "file_name": "downloads/9pro.canopus",
+      "versionCode": 43,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
