@@ -12,7 +12,7 @@
       "media/65067.png",
       "media/65070.png"
     ],
-    "icon": "media/64820.png",
+    "icon": "media/65078.png",
     "cover": "media/64827.jpg",
     "author": [
       {
@@ -64,6 +64,14 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
   }
 }
