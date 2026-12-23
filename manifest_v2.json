@@ -2,15 +2,15 @@
   "item": {
     "id": "appswitcher",
     "restype": "canopus",
-    "name": "AppSwitcher侧边栏",
-    "description": "AppSwitcher（应用切换器） 是小米手环 9 Pro的 Canopus 常驻侧边快捷坞模块。\n \n主要功能：\n \n- 轻敲屏幕左侧或右侧三下，可分别弹出左侧、右侧快捷坞；也支持边缘滑动弹出。\n​\n- 提供白色小条快捷入口，可打开快捷坞应用列表和底部拖动把手。\n​\n- 可自定义快捷坞中的应用、图标顺序和每页显示数量；支持隐藏应用在系统应用列表中的图标。\n​\n- 提供返回主页、调节亮度、打开应用等快捷操作。\n​\n- 设置页内包含灵敏度档位、校准向导、摇腕误触保护、显示与动画开关等。\n​",
+    "name": "AppSwitcher组件",
+    "description": "AppSwitcher（应用切换器） 是小米手环 的 Canopus 常驻侧边快捷坞模块。\n \n主要功能：\n \n- 轻敲屏幕左侧或右侧三下，可分别弹出左侧、右侧快捷坞；也支持边缘滑动弹出。\n​\n- 提供白色小条快捷入口，可打开快捷坞应用列表和底部拖动把手。\n​\n- 可自定义快捷坞中的应用、图标顺序和每页显示数量；支持隐藏应用在系统应用列表中的图标。\n​\n- 提供返回主页、调节亮度、打开应用等快捷操作。\n​\n- 设置页内包含灵敏度档位、校准向导、摇腕误触保护、显示与动画开关等。\n​",
     "preview": [
-      "media/65069.png",
-      "media/65064.png",
-      "media/65065.png",
-      "media/65066.png",
-      "media/65067.png",
-      "media/65070.png"
+      "media/65172.png",
+      "media/65169.png",
+      "media/65182.png",
+      "media/65181.png",
+      "media/65192.png",
+      "media/65191.png"
     ],
     "icon": "media/65078.png",
     "cover": "media/64827.jpg",
@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.6.17",
-      "file_name": "downloads/9p.canopus",
-      "versionCode": 82,
+      "version": "0.9.35",
+      "file_name": "downloads/9pro.canopus",
+      "versionCode": 139,
       "updatelogs": [
+        {
+          "version": "0.9.35",
+          "content": "1.增加灵动岛\n2.增加蜂窝列表"
+        },
         {
           "version": "0.6.17",
           "content": "1.优化ui\n2.解决动画卡顿"
@@ -41,9 +45,15 @@
       }
     },
     "xmb11": {
-      "version": "0.6.17",
+      "version": "0.9.35",
       "file_name": "downloads/11.canopus",
-      "versionCode": 82,
+      "versionCode": 139,
+      "updatelogs": [
+        {
+          "version": "0.9.35",
+          "content": "1.增加灵动岛\n2.增加蜂窝列表"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -52,9 +62,15 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.6.17",
+      "version": "0.9.35",
       "file_name": "downloads/11.canopus",
-      "versionCode": 82,
+      "versionCode": 139,
+      "updatelogs": [
+        {
+          "version": "0.9.35",
+          "content": "1.增加灵动岛\n2.增加蜂窝列表"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
