@@ -13,7 +13,7 @@
       "media/65191.png"
     ],
     "icon": "media/65078.png",
-    "cover": "media/65323.jpg",
+    "cover": "media/65349.webp",
     "author": [
       {
         "name": "play3",
@@ -24,9 +24,9 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.9.96",
+      "version": "0.9.97",
       "file_name": "downloads/AppSwitcher-9Pro-0.9.96.canopus",
-      "versionCode": 200,
+      "versionCode": 201,
       "updatelogs": [
         {
           "version": "0.9.35",
