@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-9Pro-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-9Pro-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
+        {
+          "version": "0.9.166",
+          "content": "修复图标出现在左上角的问题"
+        },
         {
           "version": "0.9.155",
           "content": "1.加高灵动岛\n2.增加齿轮列表\n3.增加背景模糊"
@@ -49,9 +53,9 @@
       }
     },
     "xmb11": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -70,9 +74,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -91,9 +95,9 @@
       }
     },
     "xmb10": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -108,9 +112,9 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -125,10 +129,14 @@
       }
     },
     "xmb10p": {
-      "version": "0.9.155",
-      "file_name": "downloads/AppSwitcher-10Pro-043-0.9.155.canopus",
-      "versionCode": 257,
+      "version": "0.9.166",
+      "file_name": "downloads/AppSwitcher-10Pro-043-0.9.166.canopus",
+      "versionCode": 268,
       "updatelogs": [
+        {
+          "version": "0.9.166",
+          "content": "修复图标出现在左上角的问题"
+        },
         {
           "version": "0.9.155",
           "content": "1.加高灵动岛\n2.增加齿轮列表\n3.增加背景模糊"
@@ -143,11 +151,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "0.9.155",
-      "strategy": "prompt",
-      "reason": "修复小米手环11卡死问题，优化了蜂窝视图"
-    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
