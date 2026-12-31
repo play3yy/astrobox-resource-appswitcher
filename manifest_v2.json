@@ -98,10 +98,14 @@
       }
     },
     "xmb10": {
-      "version": "0.9.293",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.293.canopus",
-      "versionCode": 395,
+      "version": "0.9.294",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.294.canopus",
+      "versionCode": 396,
       "updatelogs": [
+        {
+          "version": "0.9.294",
+          "content": "修复列表有时会消失的问题。"
+        },
         {
           "version": "0.9.155",
           "content": "1.加高灵动岛\n2.增加背景模糊"
@@ -115,10 +119,14 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.9.293",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.293.canopus",
-      "versionCode": 395,
+      "version": "0.9.294",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.294.canopus",
+      "versionCode": 396,
       "updatelogs": [
+        {
+          "version": "0.9.294",
+          "content": "修复列表有时会消失的问题。"
+        },
         {
           "version": "0.9.155",
           "content": "1.加高灵动岛\n2.增加背景模糊"
