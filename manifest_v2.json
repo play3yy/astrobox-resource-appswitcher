@@ -5,9 +5,9 @@
     "name": "AppSwitcher组件",
     "description": "AppSwitcher 是一个常驻型 Canopus 模块，用于把官方应用列表改造为更接近 watchOS 的操作体验，主要功能如下：\n \n- 灵动岛：顶部显示一个黑色紧凑胶囊，左侧显示当前或内置应用图标，右侧实时显示充电剩余时间、蓝牙连接时长、前台应用停留时长、亮度、低电量状态等；秒表、倒计时、闹钟、番茄钟、运动时长与距离通过 Hook 接入，Hook 失败时自动回退。\n- 动态应用网格（9 Pro / 手环 9 / 10 Pro）：watchOS 风格蜂窝布局，包含中间大图标、周围最近应用和底部 Siri 花瓣按钮；支持上滑进入完整列表、长按 400ms 拖拽换位（无震动），并可切换「最近使用 / 自定义」两种来源。\n- 完整应用列表（全部 6 个机型）：在表盘上滑进入蜂窝列表，顶部继续下拉或左缘右滑可返回；小屏机型（手环 10 / 11 / Watch 6）不做动态菜单后，直接进列表，采用 3/2 交错或统一三列网格铺满屏幕。\n- 快捷坞与手势：双击侧边坞可呼出可自定义的应用快捷坞，支持侧边手势、双击校准向导、每应用自动禁用等设置。\n- 外观：液态玻璃浓度可调（各机型均已修复）；应用图标为 watchOS 式圆形裁剪；列表滚动采用批量提交，整帧只做一次刷新。\n\n适配型号与固件\n - 小米手环 9 Pro：3.1.190\n- 小米手环 9：3.1.32❌\n- 小米手环 10：3.1.33\n- 小米手环 10 Pro：3.101.043\n- 小米手环 11：4.100.179\n- REDMI Watch 6：3.100.043❌",
     "preview": [
+      "media/device-1798711516952.png",
       "media/65172.png",
       "media/device-1798712168611.png",
-      "media/device-1798711516952.png",
       "media/65182.png",
       "media/65192.png"
     ],
@@ -56,9 +56,9 @@
       }
     },
     "xmb11": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.293",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.293.canopus",
+      "versionCode": 395,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -77,9 +77,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.293",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.293.canopus",
+      "versionCode": 395,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -98,9 +98,9 @@
       }
     },
     "xmb10": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.293",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.293.canopus",
+      "versionCode": 395,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -115,9 +115,9 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.293",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.293.canopus",
+      "versionCode": 395,
       "updatelogs": [
         {
           "version": "0.9.155",
