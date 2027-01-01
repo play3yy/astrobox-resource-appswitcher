@@ -23,9 +23,9 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-9Pro-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-9Pro-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.292",
@@ -56,9 +56,9 @@
       }
     },
     "xmb11": {
-      "version": "0.9.293",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.293.canopus",
-      "versionCode": 395,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -77,9 +77,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.9.293",
-      "file_name": "downloads/AppSwitcher-Band11-0.9.293.canopus",
-      "versionCode": 395,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-Band11-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.155",
@@ -98,9 +98,9 @@
       }
     },
     "xmb10": {
-      "version": "0.9.294",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.294.canopus",
-      "versionCode": 396,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.294",
@@ -119,9 +119,9 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.9.294",
-      "file_name": "downloads/AppSwitcher-Band10-0.9.294.canopus",
-      "versionCode": 396,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-Band10-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.294",
@@ -140,9 +140,9 @@
       }
     },
     "xmb10p": {
-      "version": "0.9.292",
-      "file_name": "downloads/AppSwitcher-10Pro-043-0.9.292.canopus",
-      "versionCode": 394,
+      "version": "0.9.295",
+      "file_name": "downloads/AppSwitcher-10Pro-043-0.9.295.canopus",
+      "versionCode": 397,
       "updatelogs": [
         {
           "version": "0.9.166",
